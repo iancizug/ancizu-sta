@@ -9,7 +9,8 @@ Repositorio de la asignatura con la implementación de la interfaz web, consumo 
 
 ## 📋 Documentación de la API: Películas y Actores
 
-**Lanzamiento del servidor:** `node server.js`
+**Lanzamiento de la API (backend):** `node server.js`
+**Lanzamiento del frontend Next.js:** npm run dev
 **URL Base:** `http://localhost:3000`
 **Herramienta de prueba recomendada:** `cURL` (Terminal CMD de Windows)
 
